@@ -65,9 +65,9 @@ def mac_operation(pattern: Matrix, filter_matrix: Matrix) -> float:
 점수 비교는 허용오차(epsilon) 기반 정책을 적용합니다:
 
 ```python
-epsilon = 1e-9
-if abs(score_cross - score_x) < epsilon:
-    judgment = 'UNDECIDED'
+EPSILON = 1e-9
+if abs(score_cross - score_x) < EPSILON:
+    return "UNDECIDED"
 ```
 
 **적용 이유**:
